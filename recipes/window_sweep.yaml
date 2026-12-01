@@ -1,0 +1,975 @@
+notes: window-sweep
+data: ../data/apjladf06ft3_mrt.txt
+
+chains:
+  - name: hw0p5_fix_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 0.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw0p5_free_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 0.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw0p5_fix_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 0.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw0p5_free_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 0.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw0p5_fix_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 0.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw0p5_free_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 0.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw1_fix_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 1.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw1_free_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 1.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw1_fix_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 1.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw1_free_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 1.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw1_fix_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 1.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw1_free_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 1.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw1p5_fix_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 1.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw1p5_free_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 1.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw1p5_fix_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 1.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw1p5_free_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 1.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw1p5_fix_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 1.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw1p5_free_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 1.5}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw2_fix_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 2.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw2_free_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 2.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw2_fix_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 2.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw2_free_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 2.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw2_fix_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 2.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw2_free_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 2.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw3_fix_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 3.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw3_free_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 3.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw3_fix_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 3.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw3_free_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 3.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw3_fix_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 3.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw3_free_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 3.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw5_fix_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 5.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw5_free_s0
+    algo: paper
+    seed: 0
+    window: {center: 3222.0969, half_width: 5.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw5_fix_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 5.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw5_free_s1
+    algo: paper
+    seed: 1
+    window: {center: 3222.0969, half_width: 5.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
+
+  - name: hw5_fix_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 5.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+      ln_white_noise_amplitude: -10.3498
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+
+  - name: hw5_free_s2
+    algo: paper
+    seed: 2
+    window: {center: 3222.0969, half_width: 5.0}
+    supersample: 10
+    nwalkers: 50
+    nburn: 20000
+    nsteps: 20000
+    thin: 10
+    restart_keep: 25
+    restart_jitter: 0.1
+    moves: {StretchMove: 1.0}
+    frozen:
+      sqrt_eccentricity_cos_periastron_argument: 0.0
+      sqrt_eccentricity_sin_periastron_argument: 0.0
+      out_of_transit_flux: 1.0
+    priors:
+      mid_transit_time: {dist: uniform, low: 3221.8969, high: 3222.2969}
+      ln_orbital_period: {dist: single_transit, low: 4.162003, high: 7.600902, exponent: -1.666667}
+      impact_parameter: {dist: impact}
+      ln_planet_to_star_radius_ratio: {dist: uniform, low: -6.907755, high: -2.302585}
+      limb_darkening: {dist: normal, mu: [0.6, 0.12], sigma: [0.07, 0.07]}
+      log10_stellar_density: {dist: normal, mu: 0.462, sigma: 0.041}
+      log10_stellar_mass: {dist: normal, mu: -0.139, sigma: 0.01}
+      eccentricity: {dist: circular, e_max: 0.9}
+      ln_white_noise_amplitude: {dist: uniform, low: -15.0, high: -5.0}
